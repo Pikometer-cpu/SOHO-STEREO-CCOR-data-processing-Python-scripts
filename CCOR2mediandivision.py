@@ -21,10 +21,10 @@ def process_folder():
     if folder_input.lower() == 'q': return
 
     # Input directory: YOURCCOR2FOLDER/images/foldername
-    input_dir = os.path.join(BASE_DIR, "images", folder_input)  # ----------------------------------------------------------------------------- CHANGE THIS!!
+    input_dir = os.path.join(BASE_DIR, "FOLDER FOR FITS", folder_input)  # ----------------------------------------------------------------------------- CHANGE THIS!!
     
     # Output directory: YOURCCOR2FOLDER/processed/foldername
-    output_dir = os.path.join(BASE_DIR, "processed", folder_input)  # ----------------------------------------------------------------------------- CHANGE THIS!!
+    output_dir = os.path.join(BASE_DIR, "FOLDER FOR PROCESSED", folder_input)  # ----------------------------------------------------------------------------- CHANGE THIS!!
     os.makedirs(output_dir, exist_ok=True) 
 
     # Get organized list of files
