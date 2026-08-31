@@ -9,7 +9,7 @@ import glob
 import numpy as np
 
 # ---------------- 1. SETUP PATHS & PARAMETERS ----------------
-BASE_DIR = r"D:\Pictures\SOHO\Nowy folder (4)\ccor2project"
+BASE_DIR = r"Disk:\Folder\Folder\...."
 GAMMA = 0.8 # Set gamma value (< 1.0 brightens faint details, > 1.0 increases contrast)
 
 # --- SHARPENING PARAMETERS ---
@@ -20,10 +20,10 @@ def process_folder():
     folder_input = input("\nEnter folder name: ").strip().strip('"')
     if folder_input.lower() == 'q': return
 
-    # Input directory: ccor2project/images/foldername
+    # Input directory: YOURCCOR2FOLDER/images/foldername
     input_dir = os.path.join(BASE_DIR, "images", folder_input)
     
-    # Output directory: ccor2project/processed/foldername
+    # Output directory: YOURCCOR2FOLDER/processed/foldername
     output_dir = os.path.join(BASE_DIR, "processed", folder_input)
     os.makedirs(output_dir, exist_ok=True) 
 
