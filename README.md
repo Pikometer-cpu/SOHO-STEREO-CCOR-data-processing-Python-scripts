@@ -4,11 +4,11 @@ This is a GitHub repository hosting Python codes that can be used to process ima
 #-----GUIDE TO PREPARING-----#
 
 To use these scripts, first, create a main folder with two subfolders: one for FITS images and another one for processed PNGs.
-Put the file in main folder, but not in any of the subfolders. Something like:
+Put the script file in main folder, but not in any of the subfolders. Something like:
 
 -Processed images
 -FITS images
-- script.py
+-script.py
 
 Before you use the script yet, open it and find the line that requires you to write your main folder location (something like (disk):\folder\folder\....) and each of subfolders.
 Check required imports.
