@@ -26,6 +26,8 @@ After that, type in
 
 python (scriptname)
 
+You will be asked which folder within FITS folder to process.
+
 Your png images will be saved in mainfolder\folder for processed\date.
 
 For viewing the PNGs, I recommend XnView and GIMP but feel free to use any other program.
